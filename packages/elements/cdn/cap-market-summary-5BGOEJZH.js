@@ -1,4 +1,4 @@
-import {a}from'./chunk-VAEDFHRU.js';import {k,a as a$1,i,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {w,l,b as b$1,c,h}from'./chunk-AQVZWCVV.js';var M=8,u=class extends k{constructor(){super(...arguments);this.indices="PSX:KSE100,PSX:KSE30,PSX:KMI30,PSX:ALLSHR";}static{this.properties={indices:{type:String}};}static{this.styles=[...k.styles,a,a$1`
+import {a}from'./chunk-PLL4JYYK.js';import {k,a as a$1,i,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {w,l,b as b$1,c,h}from'./chunk-AQVZWCVV.js';var M=8,u=class extends k{constructor(){super(...arguments);this.indices="PSX:KSE100,PSX:KSE30,PSX:KMI30,PSX:ALLSHR";}static{this.properties={indices:{type:String}};}static{this.styles=[...k.styles,a,a$1`
       :host { min-width: 280px; }
       .breadth { display: flex; height: 8px; border-radius: 99px; overflow: hidden; background: var(--_surface); }
       .breadth span { display: block; height: 100%; }

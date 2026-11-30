@@ -34,6 +34,6 @@ return array(
 	'cap-macro' => array('theme', 'palette', 'density', 'locale', 'code'),
 	'cap-fx-heatmap' => array('theme', 'palette', 'density', 'locale'),
 	'cap-commodities' => array('theme', 'palette', 'density', 'locale'),
-	'cap-screener' => array('theme', 'palette', 'density', 'locale', 'preset', 'presets'),
+	'cap-screener' => array('theme', 'palette', 'density', 'locale', 'market', 'preset', 'presets'),
 	'cap-tax-calculator' => array('theme', 'palette', 'density', 'locale', 'salary'),
 );

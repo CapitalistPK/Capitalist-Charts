@@ -24,7 +24,7 @@ A live price inside a sentence. Hover or focus shows a small quote card.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `symbol` | `PSX:OGDC` | Market and symbol, e.g. PSX:OGDC. A bare symbol means PSX. |
+| `symbol` | `PSX:OGDC` | Qualified market and symbol, e.g. PSX:OGDC, NASDAQ:AAPL or NYSE:MSFT. A bare symbol means PSX. |
 | `show` | `price`, `change`, `both` | What follows the symbol. |
 
 | Event | Description |
@@ -51,7 +51,7 @@ One symbol: live price, change, volume and market status.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `symbol` | `PSX:OGDC` | Market and symbol, e.g. PSX:OGDC. A bare symbol means PSX. |
+| `symbol` | `PSX:OGDC` | Qualified market and symbol, e.g. PSX:OGDC, NASDAQ:AAPL or NYSE:MSFT. A bare symbol means PSX. |
 
 | Event | Description |
 |---|---|
@@ -105,7 +105,7 @@ Price, change and a small area or candle chart with range tabs.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `symbol` | `PSX:OGDC` | Market and symbol, e.g. PSX:OGDC. A bare symbol means PSX. |
+| `symbol` | `PSX:OGDC` | Qualified market and symbol, e.g. PSX:OGDC, NASDAQ:AAPL or NYSE:MSFT. A bare symbol means PSX. |
 | `range` | `1D`, `5D`, `1M`, `3M`, `6M`, `YTD`, `1Y`, `5Y` | Initial chart range. |
 | `chart-type` | `area`, `line`, `candles`, `bars`, `heikin-ashi` | How prices are drawn. |
 
@@ -162,7 +162,7 @@ The full SmartCharts engine: 26 chart types, 86 indicators, 85 drawing tools, 19
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `symbol` | `PSX:OGDC` | Market and symbol, e.g. PSX:OGDC. A bare symbol means PSX. |
+| `symbol` | `PSX:OGDC` | Qualified market and symbol, e.g. PSX:OGDC, NASDAQ:AAPL or NYSE:MSFT. A bare symbol means PSX. |
 | `interval` | `1D` | Bar interval, from 1m to 12M. |
 | `chart-type` | `candles` | Any SmartCharts chart type, e.g. candles, heikin-ashi, renko. |
 | `studies` | `—` | Comma-separated indicators, e.g. RSI,MACD,EMA:50. |
@@ -236,7 +236,7 @@ Top gainers, losers and most active shares, live.
 
 ## Market map — `<cap-market-map>`
 
-Every PSX company as a tile sized by market cap and coloured by today's move, grouped by sector.
+Supported-market companies as tiles sized by market cap and coloured by today's move, grouped by sector.
 
 ```html
 <cap-market-map market="PSX" sector="" theme="auto">
@@ -329,7 +329,7 @@ One mutual fund: NAV, returns by period, a one-year NAV chart and its rank in th
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `fund` | `meezan-islamic-fund` | The fund's capitalist.pk slug. |
+| `fund` | `meezan-islamic-fund` | The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type. |
 
 | Event | Description |
 |---|---|
@@ -368,7 +368,7 @@ Upcoming dividends, bonuses, rights, splits, results and AGMs, filterable by typ
 
 ## Sector performance — `<cap-sector-performance>`
 
-Every sector's move today, weighted by market cap, with how many shares rose and fell.
+Each supported market's sector move today, weighted by market cap, with how many shares rose and fell.
 
 ```html
 <cap-sector-performance market="PSX" rows="12" theme="auto">
@@ -619,7 +619,7 @@ A fund's returns by period and its NAV over a year.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `fund` | `meezan-islamic-fund` | The fund's capitalist.pk slug. |
+| `fund` | `meezan-islamic-fund` | The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type. |
 
 | Event | Description |
 |---|---|
@@ -899,7 +899,7 @@ Gold, oil, cotton and other market prices with Pakistan's fuel prices.
 The top names for preset screens: momentum, breakouts, unusual volume and more.
 
 ```html
-<cap-screener preset="momentum" presets="momentum,breakouts,unusual_volume,relative_strength" theme="auto">
+<cap-screener market="PSX" preset="momentum" theme="auto">
   <a href="https://capitalist.pk/psx/ogdc">OGDC share price</a>
 </cap-screener>
 ```
@@ -910,6 +910,7 @@ The top names for preset screens: momentum, breakouts, unusual volume and more.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
+| `market` | `PSX` | Market family to screen, such as PSX or US. |
 | `preset` | `momentum`, `breakouts`, `unusual_volume`, `relative_strength`, `near_52_week`, `reversals` | Initial screen. |
 | `presets` | `momentum,breakouts,unusual_volume,relative_strength` | Screens offered as tabs. |
 

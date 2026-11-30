@@ -1,4 +1,4 @@
-import {e}from'./chunk-ICQF3XDI.js';import {a as a$1}from'./chunk-FACV67IN.js';import {a as a$2}from'./chunk-VAEDFHRU.js';import {k,a as a$3,j,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import'./chunk-AQVZWCVV.js';a$1();var a=class extends k{constructor(){super(...arguments);this.currencies="";this.impact="low";}static{this.properties={currencies:{type:String},impact:{type:String}};}static{this.styles=[...k.styles,a$2,a$3`
+import {e}from'./chunk-ICQF3XDI.js';import {a as a$1}from'./chunk-FACV67IN.js';import {a as a$2}from'./chunk-PLL4JYYK.js';import {k,a as a$3,j,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import'./chunk-AQVZWCVV.js';a$1();var a=class extends k{constructor(){super(...arguments);this.currencies="";this.impact="low";}static{this.properties={currencies:{type:String},impact:{type:String}};}static{this.styles=[...k.styles,a$2,a$3`
       :host { min-width: 300px; }
       .imp { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--_flat); }
       .imp.high { background: var(--_down); } .imp.medium { background: var(--_warn); }

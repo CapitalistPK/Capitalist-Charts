@@ -46,12 +46,12 @@ with the Pakistan Stock Exchange.
 | `<cap-advanced-chart>` | Charts | The full SmartCharts engine: 26 chart types, 86 indicators, 85 drawing tools, 19 intervals, compare, replay. |
 | `<cap-market-summary>` | Market | Main indices, market breadth (advancers vs decliners) and session status. |
 | `<cap-movers>` | Market | Top gainers, losers and most active shares, live. |
-| `<cap-market-map>` | Market | Every PSX company as a tile sized by market cap and coloured by today's move, grouped by sector. |
+| `<cap-market-map>` | Market | Supported-market companies as tiles sized by market cap and coloured by today's move, grouped by sector. |
 | `<cap-fx-cross-rates>` | Economy | A cross-rate table for the rupee and major currencies. |
 | `<cap-fipi-lipi>` | Flows | Net buying and selling by foreign and local investor types, with the sectors foreigners bought and sold. |
 | `<cap-fund-card>` | Funds | One mutual fund: NAV, returns by period, a one-year NAV chart and its rank in the category. |
 | `<cap-corporate-calendar>` | Calendars | Upcoming dividends, bonuses, rights, splits, results and AGMs, filterable by type. |
-| `<cap-sector-performance>` | Market | Every sector's move today, weighted by market cap, with how many shares rose and fell. |
+| `<cap-sector-performance>` | Market | Each supported market's sector move today, weighted by market cap, with how many shares rose and fell. |
 | `<cap-index-contributors>` | Market | The members lifting and dragging an index today, in approximate index points. |
 | `<cap-sector-money-map>` | Flows | Where foreign money went by sector over a day, a week and a month. |
 | `<cap-valuation>` | Company | P/E, P/B, EV/EBITDA, yield, ROE and margin against the sector median, with peers. |

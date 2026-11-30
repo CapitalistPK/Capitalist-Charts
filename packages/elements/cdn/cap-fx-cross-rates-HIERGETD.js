@@ -1,4 +1,4 @@
-import {a}from'./chunk-VAEDFHRU.js';import {k,a as a$1,j,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {M,F,a as a$2}from'./chunk-AQVZWCVV.js';var y=8;function v(s){let l=s>=100?2:s>=1?3:s>=.01?4:6;return a$2(s,l)}var p=class extends k{constructor(){super(...arguments);this.currencies="PKR,USD,EUR,GBP,SAR,AED,CNY";}static{this.properties={currencies:{type:String}};}static{this.styles=[...k.styles,a,a$1`
+import {a}from'./chunk-PLL4JYYK.js';import {k,a as a$1,j,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {M,F,a as a$2}from'./chunk-AQVZWCVV.js';var y=8;function v(s){let l=s>=100?2:s>=1?3:s>=.01?4:6;return a$2(s,l)}var p=class extends k{constructor(){super(...arguments);this.currencies="PKR,USD,EUR,GBP,SAR,AED,CNY";}static{this.properties={currencies:{type:String}};}static{this.styles=[...k.styles,a,a$1`
       :host { min-width: 300px; }
       .wrap { overflow-x: auto; }
       th[scope='row'] { font-weight: 600; color: var(--_text); font-size: 0.78rem; }

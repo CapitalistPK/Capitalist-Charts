@@ -1,0 +1,13 @@
+import {a}from'./chunk-PLL4JYYK.js';import {k,a as a$1,j,b as b$1,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {v,M,b,e}from'./chunk-AQVZWCVV.js';var u=["gainers","losers","active"],o=class extends k{constructor(){super(...arguments);this.market="PSX";this.tab="gainers";this.rows=10;}static{this.properties={market:{type:String},tab:{type:String,reflect:true},rows:{type:Number}};}static{this.styles=[...k.styles,a,a$1`
+      :host { min-width: 0; width: 100%; max-width: 100%; }
+      ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+      li { min-height: 42px; box-sizing: border-box; border-bottom: 1px solid var(--_border); overflow: hidden; }
+      li:last-child { border-bottom: 0; }
+      li a { min-width: 0; min-height: 42px; padding: 4px 0; }
+      .sym { display: block; font-weight: 600; font-size: 0.85rem; line-height: 1.15; }
+      .grow { min-width: 0; overflow: hidden; }
+      .grow .sub { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.15; }
+      .end { flex: 0 0 auto; min-width: max-content; text-align: end; display: flex; flex-direction: column; align-items: flex-end; font-size: 0.82rem; line-height: 1.15; }
+    `];}res(){return v.test(this.market)?M.movers(this.market):null}subscriptions(){let t=this.res();return t?[j(t)]:[]}row(t,s){return b$1`<li title=${t.n}>${this.link(this.quotePath(this.market,t.s),b$1`${this.monogram(t.s)}<span class="grow"><span class="sym">${t.s}</span><br /><span class="sub">${t.n}</span></span>
+        <span class="end"><span class="num">${b(t.p)}</span>${s==="active"?b$1`<span class="sub num">${e(t.vol)}</span>`:this.change(t.cp)}</span>`,t.s,"rowlink")}</li>`}render(){if(this.blockedReason)return this.blockedNotice();let t=this.res();if(!t)return this.message(this.market,this.s("unavailable"));let s=this.val(t);if(!s?.data)return s?.notFound||s?.failed?this.message(this.s("movers"),this.s("unavailable")):this.skeleton(8,this.s("movers"));let r=u.includes(this.tab)?this.tab:"gainers",f=s.data[r].slice(0,Math.max(1,Math.min(10,this.rows||10)));return this.frame(b$1`${this.s("movers")} <span class="sub">· ${this.market}</span>`,b$1`${this.tabs(u.map(e=>({key:e,label:this.s(e==="active"?"active":e)})),r,e=>{this.tab=e,this.emit("cap:select",{tab:e});},this.s("movers"))}
+        <ol>${f.map(e=>this.row(e,r))}</ol>`)}};g("cap-movers",o);export{o as CapMovers};

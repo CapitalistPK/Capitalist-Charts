@@ -1,4 +1,4 @@
-import {a as a$1}from'./chunk-PEV3TAL3.js';import {e}from'./chunk-ICQF3XDI.js';import {a}from'./chunk-FACV67IN.js';import {a as a$2}from'./chunk-VAEDFHRU.js';import {a as a$3,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {e as e$1,a as a$4}from'./chunk-AQVZWCVV.js';a();var o=class extends a$1{constructor(){super(...arguments);this.titleKey="insiders";}static{this.styles=[...a$1.styles,a$2,a$3`
+import {a as a$1}from'./chunk-PEV3TAL3.js';import {e}from'./chunk-ICQF3XDI.js';import {a}from'./chunk-FACV67IN.js';import {a as a$2}from'./chunk-PLL4JYYK.js';import {a as a$3,b,g}from'./chunk-IYZR73NK.js';import'./chunk-27VB6R7A.js';import {e as e$1,a as a$4}from'./chunk-AQVZWCVV.js';a();var o=class extends a$1{constructor(){super(...arguments);this.titleKey="insiders";}static{this.styles=[...a$1.styles,a$2,a$3`
       :host { min-width: 300px; }
       .stats { display: flex; gap: 14px; font-size: 0.75rem; color: var(--_muted); flex-wrap: wrap; }
       .stats b { font-weight: 600; }
