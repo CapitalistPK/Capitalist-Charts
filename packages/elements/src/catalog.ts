@@ -138,7 +138,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   {
     tag: 'cap-fund-card', name: 'CapFundCard', title: 'Fund card', family: 'funds', shapes: ['card'], size: { width: '360px', height: '340px' }, data: 'L1', phase: 1,
     description: 'One mutual fund: NAV, returns by period, a one-year NAV chart and its rank in the category.',
-    attributes: [{ name: 'fund', value: 'meezan-islamic-fund', description: 'The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type.' }],
+    attributes: [{ name: 'fund', value: 'meezan-islamic-fund', description: 'The fund name or name-based slug. Browse the directory by name, AMC, category or type.' }],
   },
   {
     tag: 'cap-corporate-calendar', name: 'CapCorporateCalendar', title: 'Corporate calendar', family: 'calendar', shapes: ['tall', 'panel'], size: { width: '340px', height: '560px' }, data: 'L1', phase: 1,
@@ -196,7 +196,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   {
     tag: 'cap-fund-performance', name: 'CapFundPerformance', title: "Fund performance", family: 'funds', shapes: ['panel'], size: { width: '420px', height: '380px' }, data: 'L1', phase: 2,
     description: "A fund's returns by period and its NAV over a year.",
-    attributes: [{ name: "fund", value: "meezan-islamic-fund", description: "The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type." }],
+    attributes: [{ name: "fund", value: "meezan-islamic-fund", description: "Pass the published fund name or its name-based capitalist.pk slug. Search the directory by AMC, category, or product type." }],
   },
   {
     tag: 'cap-fund-leaderboard', name: 'CapFundLeaderboard', title: "Fund leaderboard", family: 'funds', shapes: ['tall'], size: { width: '340px', height: '520px' }, data: 'L1', phase: 2,

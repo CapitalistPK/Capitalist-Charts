@@ -329,7 +329,7 @@ One mutual fund: NAV, returns by period, a one-year NAV chart and its rank in th
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `fund` | `meezan-islamic-fund` | The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type. |
+| `fund` | `meezan-islamic-fund` | The fund name or name-based slug. Browse the directory by name, AMC, category or type. |
 
 | Event | Description |
 |---|---|
@@ -619,7 +619,7 @@ A fund's returns by period and its NAV over a year.
 | `palette` | `pk`, `cvd` | Up/down colours: green/red, or blue/orange for colour-blind readers. |
 | `density` | `comfortable`, `compact` | Spacing. |
 | `locale` | `en`, `ur` | Language. Urdu switches to right-to-left. |
-| `fund` | `meezan-islamic-fund` | The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type. |
+| `fund` | `meezan-islamic-fund` | Pass the published fund name or its name-based capitalist.pk slug. Search the directory by AMC, category, or product type. |
 
 | Event | Description |
 |---|---|
