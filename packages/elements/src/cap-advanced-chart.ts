@@ -30,7 +30,7 @@ export class CapAdvancedChart extends CapElement {
   static override styles = [
     ...CapElement.styles,
     css`
-      :host { min-width: 300px; }
+      :host { min-width: 0; width: 100%; max-width: 100%; }
       .card { height: 100%; position: relative; }
       iframe { border: 0; width: 100%; flex: 1; min-height: 0; display: block; background: var(--_bg); }
       .skel { position: absolute; inset: 0 0 26px; border-radius: 0; }
@@ -86,7 +86,7 @@ export class CapAdvancedChart extends CapElement {
       <iframe
         src=${src}
         title=${`${r.symbol} ${this.s('chart')}`}
-        loading="lazy"
+        loading="eager"
         referrerpolicy="origin"
         allow="fullscreen; clipboard-write"
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"

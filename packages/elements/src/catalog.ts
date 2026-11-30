@@ -35,7 +35,7 @@ export interface WidgetSpec {
   phase: 1 | 2 | 3;
 }
 
-const SYMBOL = (value = 'PSX:OGDC'): AttributeSpec => ({ name: 'symbol', value, description: 'Market and symbol, e.g. PSX:OGDC. A bare symbol means PSX.' });
+const SYMBOL = (value = 'PSX:OGDC'): AttributeSpec => ({ name: 'symbol', value, description: 'Qualified market and symbol, e.g. PSX:OGDC, NASDAQ:AAPL or NYSE:MSFT. A bare symbol means PSX.' });
 export const RANGES = ['1D', '5D', '1M', '3M', '6M', 'YTD', '1Y', '5Y'] as const;
 const RANGE: AttributeSpec = { name: 'range', value: '1D', options: RANGES, description: 'Initial chart range.' };
 
@@ -122,7 +122,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   },
   {
     tag: 'cap-market-map', name: 'CapMarketMap', title: 'Market map', family: 'market', shapes: ['panel', 'full'], size: { width: '100%', height: '480px' }, data: 'L0', phase: 1,
-    description: 'Every PSX company as a tile sized by market cap and coloured by today\'s move, grouped by sector.',
+    description: 'Supported-market companies as tiles sized by market cap and coloured by today\'s move, grouped by sector.',
     attributes: [{ name: 'market', value: 'PSX', description: 'Market.' }, { name: 'sector', value: '', description: 'Show one sector only.' }],
   },
   {
@@ -138,7 +138,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   {
     tag: 'cap-fund-card', name: 'CapFundCard', title: 'Fund card', family: 'funds', shapes: ['card'], size: { width: '360px', height: '340px' }, data: 'L1', phase: 1,
     description: 'One mutual fund: NAV, returns by period, a one-year NAV chart and its rank in the category.',
-    attributes: [{ name: 'fund', value: 'meezan-islamic-fund', description: 'The fund\'s capitalist.pk slug.' }],
+    attributes: [{ name: 'fund', value: 'meezan-islamic-fund', description: 'The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type.' }],
   },
   {
     tag: 'cap-corporate-calendar', name: 'CapCorporateCalendar', title: 'Corporate calendar', family: 'calendar', shapes: ['tall', 'panel'], size: { width: '340px', height: '560px' }, data: 'L1', phase: 1,
@@ -150,7 +150,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   },
   {
     tag: 'cap-sector-performance', name: 'CapSectorPerformance', title: "Sector performance", family: 'market', shapes: ['card', 'panel'], size: { width: '420px', height: '420px' }, data: 'L0', phase: 2,
-    description: "Every sector's move today, weighted by market cap, with how many shares rose and fell.",
+    description: "Each supported market's sector move today, weighted by market cap, with how many shares rose and fell.",
     attributes: [{ name: "market", value: "PSX", description: "Market." }, { name: "rows", value: "12", description: "Sectors shown." }],
   },
   {
@@ -196,7 +196,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   {
     tag: 'cap-fund-performance', name: 'CapFundPerformance', title: "Fund performance", family: 'funds', shapes: ['panel'], size: { width: '420px', height: '380px' }, data: 'L1', phase: 2,
     description: "A fund's returns by period and its NAV over a year.",
-    attributes: [{ name: "fund", value: "meezan-islamic-fund", description: "The fund's capitalist.pk slug." }],
+    attributes: [{ name: "fund", value: "meezan-islamic-fund", description: "The fund name or its name-based capitalist.pk slug. Use the fund directory to find a record by name, AMC, category or product type." }],
   },
   {
     tag: 'cap-fund-leaderboard', name: 'CapFundLeaderboard', title: "Fund leaderboard", family: 'funds', shapes: ['tall'], size: { width: '340px', height: '520px' }, data: 'L1', phase: 2,
@@ -251,7 +251,7 @@ export const CATALOG: readonly WidgetSpec[] = [
   {
     tag: 'cap-screener', name: 'CapScreener', title: "Screener", family: 'tools', shapes: ['full', 'panel'], size: { width: '560px', height: '480px' }, data: 'L1', phase: 3,
     description: "The top names for preset screens: momentum, breakouts, unusual volume and more.",
-    attributes: [{ name: "preset", value: "momentum", options: ["momentum", "breakouts", "unusual_volume", "relative_strength", "near_52_week", "reversals"], description: "Initial screen." }, { name: "presets", value: "momentum,breakouts,unusual_volume,relative_strength", description: "Screens offered as tabs." }],
+    attributes: [{ name: "market", value: "PSX", description: "Market family to screen, such as PSX or US." }, { name: "preset", value: "momentum", options: ["momentum", "breakouts", "unusual_volume", "relative_strength", "near_52_week", "reversals"], description: "Initial screen." }, { name: "presets", value: "momentum,breakouts,unusual_volume,relative_strength", description: "Screens offered as tabs." }],
   },
   {
     tag: 'cap-tax-calculator', name: 'CapTaxCalculator', title: "Salary tax calculator", family: 'tools', shapes: ['panel', 'card'], size: { width: '340px', height: '320px' }, data: 'L1', phase: 3,

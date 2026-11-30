@@ -32,7 +32,11 @@ export class CapFundPerformance extends CapElement {
   private readonly size = new SizeWatcher(() => this.requestUpdate());
   private readonly gid = `cfp${++uid}`;
   private slug() {
-    const s = this.fund.trim().toLowerCase();
+    const s = this.fund.trim().toLowerCase()
+      .replace(/&/g, ' and ')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 80);
     return FUND_SLUG_PATTERN.test(s) ? s : null;
   }
   protected override subscriptions(): Sub[] {

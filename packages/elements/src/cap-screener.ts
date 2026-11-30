@@ -14,7 +14,7 @@ useExtraStrings();
 /** `<cap-screener preset="momentum">`: the top names for a preset screen, refreshed hourly. */
 export class CapScreener extends CapElement {
   static override properties: PropertyDeclarations = { market: { type: String }, preset: { type: String, reflect: true }, presets: { type: String } };
-  static override styles = [...CapElement.styles, parts, css`:host { min-width: 320px; } .wrap { overflow-x: auto; }`];
+  static override styles = [...CapElement.styles, parts, css`:host { min-width: 0; width: 100%; max-width: 100%; } .wrap { flex: 1 1 auto; min-width: 0; max-width: 100%; overflow-x: auto; overflow-y: auto; }`];
   market = 'PSX';
   preset: ScreenPreset = 'momentum';
   /** Presets offered as tabs (comma-separated); empty = only `preset`. */

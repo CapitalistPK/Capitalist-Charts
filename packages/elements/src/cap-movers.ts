@@ -16,14 +16,15 @@ export class CapMovers extends CapElement {
     ...CapElement.styles,
     parts,
     css`
-      :host { min-width: 260px; }
+      :host { min-width: 0; width: 100%; max-width: 100%; }
       ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-      li { height: 38px; box-sizing: border-box; border-bottom: 1px solid var(--_border); overflow: hidden; }
+      li { min-height: 42px; box-sizing: border-box; border-bottom: 1px solid var(--_border); overflow: hidden; }
       li:last-child { border-bottom: 0; }
-      li a { height: 100%; padding: 4px 0; }
-      .sym { font-weight: 600; font-size: 0.85rem; }
-      .grow .sub { display: block; }
-      .end { text-align: end; display: flex; flex-direction: column; align-items: flex-end; font-size: 0.82rem; }
+      li a { min-width: 0; min-height: 42px; padding: 4px 0; }
+      .sym { display: block; font-weight: 600; font-size: 0.85rem; line-height: 1.15; }
+      .grow { min-width: 0; overflow: hidden; }
+      .grow .sub { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.15; }
+      .end { flex: 0 0 auto; min-width: max-content; text-align: end; display: flex; flex-direction: column; align-items: flex-end; font-size: 0.82rem; line-height: 1.15; }
     `,
   ];
 

@@ -33,8 +33,17 @@ export class CapFundCard extends CapElement {
   private readonly size = new SizeWatcher(() => this.requestUpdate());
   private readonly gid = `cfc${++uid}`;
 
+  /** Accept the published slug or a human-entered fund name. Directory names become slugs. */
+  private slug(): string {
+    return this.fund.trim().toLowerCase()
+      .replace(/&/g, ' and ')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 80);
+  }
+
   private res() {
-    const slug = this.fund.trim().toLowerCase();
+    const slug = this.slug();
     return FUND_SLUG_PATTERN.test(slug) ? resources.fund(slug) : null;
   }
   protected override subscriptions(): Sub[] {
